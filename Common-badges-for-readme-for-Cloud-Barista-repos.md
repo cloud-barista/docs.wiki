@@ -16,7 +16,7 @@ CB-Tumblebug repo: https://github.com/cloud-barista/cb-tumblebug/blob/master/REA
 [![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/cloud-barista/cb-tumblebug?label=go.mod)](https://github.com/cloud-barista/cb-tumblebug/blob/master/go.mod)
 [![Repo Size](https://img.shields.io/github/repo-size/cloud-barista/cb-tumblebug)](#)
 [![GoDoc](https://godoc.org/github.com/cloud-barista/cb-tumblebug?status.svg)](https://pkg.go.dev/github.com/cloud-barista/cb-tumblebug@master)
-[![Swagger API Doc](https://img.shields.io/badge/Swagger-API%20Doc-brightgreen)](https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/master/src/docs/swagger.yaml)
+[![Swagger API Doc](https://img.shields.io/badge/API%20Doc-Swagger-brightgreen)](https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/master/src/docs/swagger.yaml)
 
 [![Release Version](https://img.shields.io/github/v/release/cloud-barista/cb-tumblebug)](https://github.com/cloud-barista/cb-tumblebug/releases)
 [![License](https://img.shields.io/github/license/cloud-barista/cb-tumblebug)](https://github.com/cloud-barista/cb-tumblebug/blob/master/LICENSE)
@@ -90,5 +90,5 @@ License | 저장소의 LICENSE 파일에 입력된 라이선스를 표시 | - sh
 All Contributors | All Contributors 기준의 컨트리뷰터 수를 표시 | - https://github.com/all-contributors/all-contributors 의 커스텀 Badge를 통해 제공 |  
 Coverage | Code Coverage | - shields.io 를 통해 제공 <br/>   - “Code Coverage”  from Shields IO:   coverage\|xx% |  
 Platform | Platform & Version Support | - shields.io 를 통해 제공 <br/>   - “Platform & Version Support” from   Shields IO: platform\|linux-64 |  
-API reference | API 참조 문서 링크 표시 | - shields.io 를 통해 제공 <br/>   - 예시: https://img.shields.io/badge/Swagger-API%20Doc-brightgreen |  
+API reference | API 참조 문서 링크 표시 | - shields.io 를 통해 제공 <br/>   - 예시: https://img.shields.io/badge/API%20Doc-Swagger-brightgreen |  
 
