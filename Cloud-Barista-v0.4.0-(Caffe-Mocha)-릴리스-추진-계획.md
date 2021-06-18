@@ -2,13 +2,13 @@
 ### ■ Cloud-Barista v0.4.0 (Caffe Mocha) 릴리스 추진 계획
 
 - 릴리스 리드 : 손석호(주), 서지훈(부)
-- 릴리스 목표일 : 2021/06/30 (금) 오후 3시
+- 릴리스 목표일 : 2021/06/30 (수) 오후 3시
 
 - 릴리스 대상 FW
   - CB-Spider, CB-Tumblebug, CB-Dragonfly, CB-Ladybug, cb-webtool,     cb-apigw, cb-operator, cb-log, cb-store
   - 참고: CB-Larva(cb-cladnet)은 현재 PoC 단계로 정식 릴리스에 포함하지는 않고,  Readme에 링크를 제공하여 PoC 코드로써 활용 및 기여할 수 있도록 가이드
 
-### ■ [~06/30(금) 오전 11시] 프레임워크(저장소)별 Pre-Release 준비 
+### ■ [~06/30(수) 오전 11시] 프레임워크(저장소)별 Pre-Release 준비 
 
 - 릴리스 포함 기능 및 테스트 범위
   - 시스템 및 기능 안정화 측면에서만 개선 (행사에 포함된 내용 이외에 신규 기능 개발 없음)
