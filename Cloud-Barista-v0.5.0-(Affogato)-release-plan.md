@@ -5,8 +5,8 @@
 - 릴리스 목표일 : 2021/12/16 (목) 오후 3시
 
 - 릴리스 대상 FW
-  - CB-Spider, CB-Tumblebug, CB-MCKS, CB-Ladybug, CB-Dragonfly, cb-webtool, cb-apigw, cb-operator, cb-log, cb-store
-  - 참고: CB-Larva(cb-cladnet)은 현재 PoC 단계로 정식 릴리스에 포함하지는 않고,  Readme에 링크를 제공하여 PoC 코드로써 활용 및 기여할 수 있도록 가이드
+  - CB-Spider, CB-Tumblebug, CB-MCKS, CB-Dragonfly, cb-webtool, cb-apigw, cb-operator, cb-log, cb-store
+  - 참고: CB-Larva(cb-cladnet), CB-Ladybug 은 현재 PoC 단계로 정식 릴리스에 포함하지는 않고,  Readme에 링크를 제공하여 PoC 코드로써 활용 및 기여할 수 있도록 가이드
 
 ### ■ [~12/16(목) 오전 11시] 프레임워크(저장소)별 Pre-Release 준비 
 
@@ -21,8 +21,8 @@
 
   | 마감 일정   | 12/7(화)   | 12/9(목)      | 12/14(화)      | 12/16(목)<br>오전 11시 | 12/16(목)<br>정오 |
   | -------- | --------- | ------------ | ------------ | ----------------- | ------------- |
-  | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | CB-Ladybug        | cb-operator   |
-  | 대상 저장소  |  cb-log   |              | CB-Dragonfly   | cb-webtool        |                   |
+  | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | cb-webtool        | cb-operator   |
+  | 대상 저장소  |  cb-log   |              | CB-Dragonfly   |         |                   |
   | 대상 저장소  |  cb-store |           |              |              |                   |
 
   @ FW별 통합 테스트가 빨리 처리가 되는 경우, 일정을 조금씩 조정  
