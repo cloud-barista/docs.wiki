@@ -25,7 +25,7 @@
     - https://github.com/cloud-barista/cb-operator/tree/master/docker-compose-mode-files
   - 기능 시험 대상 클라우드 
     - AWS, GCP, Azure, Alibaba, Tencent, IBM-VPC, Cloudit, OpenStack
-    - 그 이외에 국내 클라우드 드라이버 등, 작업 중인 드라이버는 릴리스 및 테스트에 포함하지 않음
+    - 그 이외의 국내 클라우드 드라이버 등, 작업 중인 드라이버는 릴리스 및 테스트에 포함하지 않음
   - v0.6.0 릴리스 FW별 특이 사항
     - CB-Dragonfly: K8s 관련 모니터링 기능은 MCKS와 연동하지 않고, 기존 방식대로 K8s native API를 활용하여 자체 테스트 진행 (테스트 CSP는 무관)
     - cb-webtool: CB-Dragonfly를 통한 K8s 모니터링은 연동 및 연동 테스트에 포함하지 않음
