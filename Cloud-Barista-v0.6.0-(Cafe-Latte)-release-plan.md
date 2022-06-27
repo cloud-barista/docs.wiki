@@ -27,7 +27,7 @@
     - AWS, GCP, Azure, Alibaba, Tencent, IBM-VPC, Cloudit, OpenStack
     - 그 이외의 국내 클라우드 드라이버 등, 작업 중인 드라이버는 릴리스 및 테스트에 포함하지 않음
   - v0.6.0 릴리스 FW별 특이 사항
-    - CB-Dragonfly: K8s 관련 모니터링 기능은 MCKS와 연동하지 않고, 기존 방식대로 K8s native API를 활용하여 자체 테스트 진행 (테스트 CSP는 무관)
+    - CB-Dragonfly: K8s 관련 모니터링 기능은 MCKS와 연동하지 않고, 기존 방식대로 Native K8s를 활용하여 자체 테스트 진행 (테스트 CSP는 무관)
     - cb-webtool: CB-Dragonfly를 통한 K8s 모니터링 가시화는 연동 및 연동 테스트에 포함하지 않음
 
 - 통합 및 테스트 일정 
@@ -35,7 +35,7 @@
   | 마감 일정   | ~ 06/28(화)    | ~ 07/01(금)      | ~ 07/06(수)      | ~ 07/07(목) 오전 | ~ 07/08(금) 오전 |
   | -------- | --------- | ------------ | ------------ | ----------------- | ------------- |
   | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | cb-webtool (MCKS 관련 기능)        | cb-operator   |
-  | 대상 저장소  |  cb-log   |              | CB-Dragonfly (MCIS 관련 기능)   | CB-Dragonfly (K8s native API 기준 테스트) |                   |
+  | 대상 저장소  |  cb-log   |              | CB-Dragonfly (MCIS 관련 기능)   | CB-Dragonfly (Native K8s로 테스트) |                   |
   | 대상 저장소  |  cb-store |           | cb-webtool (MCIS 관련 기능) |              |                   |
 
   @ FW별 단계별 작업. 단, 선행FW의 최종 릴리스를 기다리지 말고, pre-release 등을 활용하여 최대한 미리 연동 테스트 진행 필요
