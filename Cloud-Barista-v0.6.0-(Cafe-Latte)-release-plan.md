@@ -52,6 +52,7 @@
 - Pre-release 생성 (Tag: v0.6.xx)
     (스타일 참고: https://github.com/cloud-barista/cb-tumblebug/releases/tag/v0.5.5)
   - 작업 완료 시, mcloud-barista@googlegroups.com 또는 Cloud-Barista Slack의 sig-release 채널에 공지
+    - 공유 내용: 프리릴리스 링크, Readme 링크, 프리릴리스 API 문서, 클라우드별 테스트 사항, 이슈 등
 
 
 ### ■ [~07/08(금) 오후 3시] 개별 FW 릴리스, 통합 소스 구성 및 업로드
