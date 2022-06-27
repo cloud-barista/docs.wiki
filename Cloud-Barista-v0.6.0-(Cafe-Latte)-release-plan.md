@@ -11,7 +11,7 @@
   - CB-Dragonfly
   - cb-webtool
   - cb-operator, cb-log, cb-store
-  - 참고: CB-Ladybug, CB-Larva(cb-cladnet)은 릴리스에 포함하지는 않고, Readme에 링크를 제공하여 활용 및 기여할 수 있도록 가이드, versioning은 각 리더의 결정에 따름
+  - 참고: CB-Ladybug, CB-Larva(cb-cladnet)는 이번 릴리스에 포함하지는 않고, Readme에 링크를 제공하여 활용 및 기여할 수 있도록 가이드, versioning은 각 리더의 결정에 따름
 
 ### ■ [~07/08(금) 오전 11시] 프레임워크(저장소)별 Pre-Release 준비 
 
