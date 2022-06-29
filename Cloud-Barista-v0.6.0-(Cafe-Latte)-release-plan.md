@@ -32,11 +32,11 @@
 
 - 통합 및 테스트 일정 
 
-  | 마감 일정   | ~ 06/28(화)    | ~ 07/01(금)      | ~ 07/06(수)      | ~ 07/07(목) 오전 | ~ 07/08(금) 오전 |
+  | 마감 일정   | ~ 06/29(수)   | ~ 07/01(금)      | ~ 07/06(수)      | ~ 07/07(목) 오전 | ~ 07/08(금) 오전 |
   | -------- | --------- | ------------ | ------------ | ----------------- | ------------- |
-  | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | cb-webtool (MCKS 관련 UI)        | cb-operator   |
-  | 대상 저장소  |  cb-log   |              | CB-Dragonfly (MCIS 관련 UI)   | CB-Dragonfly (Native K8s로 테스트) |                   |
-  | 대상 저장소  |  cb-store |           | cb-webtool (MCIS 관련 기능) |              |                   |
+  | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | CB-Dragonfly (MCIS 관련 UI)       | cb-operator   |
+  | 대상 저장소  |  cb-log   |              |                | CB-Dragonfly (Native K8s로 테스트) |                   |
+  | 대상 저장소  |  cb-store |           |   cb-webtool (MCIS 관련 기능)   | cb-webtool (MCKS 관련 UI)  |                   |
 
   @ FW별 단계별 작업. 단, 선행FW의 최종 릴리스를 기다리지 말고, pre-release 등을 활용하여 최대한 미리 연동 테스트 진행 필요
   @ FW별 통합 테스트가 빨리 처리가 되는 경우, 일정을 조금씩 조정  
