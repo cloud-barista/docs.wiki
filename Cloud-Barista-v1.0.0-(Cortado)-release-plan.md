@@ -39,9 +39,9 @@
   | 대상 저장소  |  cb-log   |              |                | CB-Dragonfly (Native K8s로 테스트) |                   |
   | 대상 저장소  |  cb-store |           |   cb-webtool (MCIS 관련 기능)   | cb-webtool (MCKS 관련 UI)  |                   |
 
-  @ FW별 단계별 작업. 단, 선행FW의 최종 릴리스를 기다리지 말고, pre-release 등을 활용하여 최대한 미리 연동 테스트 진행 필요
-  @ FW별 통합 테스트가 빨리 처리가 되는 경우, 일정을 조금씩 조정  
-  @ 일정에 영향을 주는 문제 발생시, mcloud-barista@googlegroups.com 또는 sig-release 채널에 공지
+  - FW별 단계별 작업. 단, 선행FW의 최종 릴리스를 기다리지 말고, pre-release 등을 활용하여 최대한 미리 연동 테스트 진행 필요
+  - FW별 통합 테스트가 빨리 처리가 되는 경우, 일정을 조금씩 조정  
+  - 일정에 영향을 주는 문제 발생시, mcloud-barista@googlegroups.com 또는 sig-release 채널에 공지
 
 - 문서화 (FW에서 각자 작업하여 Pre-release에 포함. 통합 시험 작업과 독립적으로 선행 필요)
   - API 문서 업데이트
