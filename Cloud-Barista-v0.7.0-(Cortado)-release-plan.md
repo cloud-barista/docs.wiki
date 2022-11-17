@@ -1,5 +1,5 @@
 
-### ■ Cloud-Barista v1.0.0 (Cortado) 릴리스 추진 계획
+### ■ Cloud-Barista v0.7.0 (Cortado) 릴리스 추진 계획
 
 - 릴리스 리드 : 서지훈(주), 손석호(부)
 - 릴리스 목표일 : **2022/11/25 (금) 오후 4시**
@@ -26,7 +26,7 @@
   - 기능 시험 대상 클라우드 
     - AWS, GCP, Azure, Alibaba, Tencent, IBM-VPC, Cloudit, OpenStack
     - 그 이외의 국내 클라우드 드라이버 등, 작업 중인 드라이버는 릴리스 및 테스트에 포함하지 않음
-  - v1.0.0 릴리스 FW별 특이 사항
+  - v0.7.0 릴리스 FW별 특이 사항
     - TBA
 <!--    - CB-Dragonfly: K8s 관련 모니터링 기능은 MCKS와 연동하지 않고, 기존 방식대로 Native K8s를 활용하여 자체 테스트 진행 (테스트 CSP는 무관)
     - cb-webtool: CB-Dragonfly를 통한 K8s 모니터링 가시화는 연동 및 연동 테스트에 포함하지 않음 -->
@@ -45,7 +45,7 @@
 
 - 문서화 (FW에서 각자 작업하여 Pre-release에 포함. 통합 시험 작업과 독립적으로 선행 필요)
   - API 문서 업데이트
-  - Readme 업데이트 (Readme는 모든 정보를 v1.0.0으로 미리 지정)
+  - Readme 업데이트 (Readme는 모든 정보를 v0.7.0으로 미리 지정)
   - 지원 클라우드 정보 업데이트 (스타일 참고: https://github.com/cloud-barista/cb-tumblebug/discussions/429)
   - ChangeLog 작성 
     (스타일 참고: https://github.com/cloud-barista/cb-tumblebug/blob/master/CHANGELOG.md)
@@ -58,11 +58,11 @@
 
 ### ■ [~11/25(금) 오후 3시] 개별 FW 릴리스, 통합 소스 구성 및 업로드
 
-- 개별 FW 릴리스 (v1.0.0)
+- 개별 FW 릴리스 (v0.7.0)
 - cloud-barista/cloud-barista 저장소 소스 업데이트
 - cloud-barista/cloud-barista 저장소 Readme 및 사용 방법 업데이트 
 
 ### ■ [~11/25(금) 오후 4시] 통합 소스 릴리스 생성
 
-- cloud-barista/cloud-barista 릴리스 생성 (v1.0.0)
+- cloud-barista/cloud-barista 릴리스 생성 (v0.7.0)
 - 릴리스 관련 문서 업데이트
