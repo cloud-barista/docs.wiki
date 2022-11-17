@@ -20,7 +20,7 @@
 - 릴리스 포함 기능 및 테스트 범위
   - 프레임워크간 연동 및 시스템 안정화 측면에서만 개선 
     - 행사에 포함된 내용 이외에 추가 기능은 릴리스 대상 아님
-  - cb-operator에서 FW의 컨테이너 이미지를 바로 활용할 수 있도록, cb-operator의 Helm 차트, dockerComopose 파일 등을 확인하여, 수정이 필요한 경우 미리 업데이트 요청
+  - cb-operator에서 FW의 컨테이너 이미지를 바로 활용할 수 있도록, cb-operator의 Helm 차트, Docker Compose 파일 등을 확인하여, 수정이 필요한 경우 미리 업데이트 요청
     - https://github.com/cloud-barista/cb-operator/tree/master/helm-chart
     - https://github.com/cloud-barista/cb-operator/tree/master/docker-compose-mode-files
   - 기능 시험 대상 클라우드 
