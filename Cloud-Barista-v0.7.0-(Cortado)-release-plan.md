@@ -35,8 +35,8 @@
 
   | 마감 일정   | ~ 11/18(금)   | ~ 11/21(월)      | ~ 11/23(수)      | ~ 11/24(목) 오전 | ~ 11/25(금) 오전 |
   | -------- | --------- | ------------ | ------------ | ----------------- | ------------- |
-  | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | CB-Dragonfly (MCIS 관련 UI)       | cb-operator   |
-  | 대상 저장소  |  cb-log   |              |                | CB-Dragonfly (Native K8s로 테스트) |                   |
+  | 대상 저장소  | CB-Spider | CB-Tumblebug | CB-MCKS        | CB-Dragonfly       | cb-operator   |
+  | 대상 저장소  |  cb-log   |              |                |  |                   |
   | 대상 저장소  |  cb-store |           |   cb-webtool (MCIS 관련 기능)   | cb-webtool (MCKS 관련 UI)  |                   |
 
   - FW별 단계별 작업. 단, 선행FW의 최종 릴리스를 기다리지 말고, pre-release 등을 활용하여 최대한 미리 연동 테스트 진행 필요
